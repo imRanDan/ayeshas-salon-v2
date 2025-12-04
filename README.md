@@ -1,17 +1,74 @@
 # Ayesha's Hair Salon
-A mobile-first responsive website that displays Ayesha's Hair Salon and their services.
+
+A modern, responsive website for Ayesha's Hair Salon built with Next.js and Tailwind CSS.
 
 **Link to project:** https://ayeshas-salon-responsive.netlify.app/
 
-## How It's Made:
-I wanted to work on strengthing my responsive web design skills, and to keep the tech simple, I worked with HTML5 and CSS3. I used a mobile-first approach to design each section one at a time. some JS used for the navbar to open and close
+## Tech Stack
 
-**Tech used:** HTML5 - CSS3 - JavaScript
+- **Next.js 14** - React framework with App Router
+- **TypeScript** - Type-safe development
+- **Tailwind CSS** - Utility-first CSS framework
+- **React** - UI library
 
-## Optimizations
+## Getting Started
 
-If I had more time I would have built more pages for the sake of organizing the information but decided on keeping it simple with a landing page where all necessary info is viewable.
+First, install the dependencies:
 
-## Lessons Learned:
+```bash
+npm install
+```
 
-Learning more about mobile responsiveness and following a mobile-first approach has changed my way of building applications from the ground-up.
+Then, run the development server:
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## Project Structure
+
+```
+├── app/
+│   ├── globals.css      # Global styles with Tailwind
+│   ├── layout.tsx       # Root layout
+│   └── page.tsx         # Home page
+├── components/          # React components
+│   ├── Navbar.tsx
+│   ├── Hero.tsx
+│   ├── Services.tsx
+│   ├── CallToAction.tsx
+│   ├── Stylers.tsx
+│   ├── CouponBanner.tsx
+│   ├── Lookbook.tsx
+│   └── Footer.tsx
+├── public/
+│   └── img/            # Static images
+└── ...
+```
+
+## Features
+
+- Mobile-first responsive design
+- Hamburger menu for mobile navigation
+- Smooth scrolling navigation
+- Modern UI with Tailwind CSS
+- Optimized images with Next.js Image component
+- TypeScript for type safety
+
+## Build for Production
+
+```bash
+npm run build
+npm start
+```
+
+## Lessons Learned
+
+Converting from vanilla HTML/CSS/JS to Next.js and Tailwind CSS provided experience with:
+- React component architecture
+- Next.js App Router
+- Tailwind CSS utility classes
+- TypeScript integration
+- Modern web development practices
